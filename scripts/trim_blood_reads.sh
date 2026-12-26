@@ -55,7 +55,6 @@ process_sample() {
     fastp \
         -i "$input" \
         -o "$temp_out" \
-        --disable_adapter_trimming \
         --thread "$THREADS_PER_JOB" \
         --qualified_quality_phred 20 \
         --length_required 7 \
