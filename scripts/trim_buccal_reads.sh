@@ -58,7 +58,6 @@ while read fq; do
     fastp \
         -i "$input" \
         -o "$temp_out" \
-        --disable_adapter_trimming \
         --thread 4 \
         --qualified_quality_phred 20 \
         --length_required 7 \
